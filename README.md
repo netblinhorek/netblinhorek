@@ -5,7 +5,7 @@
 
 Студентка ИТММ ННГУ (Computer Science) и выпускница трека Java-разработки в **Т-Академии**. Проектирую отказоустойчивые бэкенд-сервисы на **Java / Spring Boot**, работаю с реляционными базами данных (**PostgreSQL**), брокерами сообщений (**Kafka**) и многопоточностью.
 
-[![Telegram](https://img.shields.io/badge/Telegram-@your__telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/your_telegram)
+[![Telegram](ttps://img.shields.io/badge/Telegram-@your__telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/netblinhorek)
 [![Email](https://img.shields.io/badge/Email-your.email@example.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 [![HH.ru](https://img.shields.io/badge/Резюме-hh.ru-D6001C?style=for-the-badge)](https://hh.ru/)
 
